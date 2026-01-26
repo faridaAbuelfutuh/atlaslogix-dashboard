@@ -18,7 +18,6 @@ const { login } = useAuth();
     try {
       await login({ email, password });
       
-      // Redirect to dashboard after successful login
       navigate('/dashboard');
       
     } catch (err) {
@@ -37,22 +36,15 @@ const { login } = useAuth();
   return (
     <div className="min-h-screen bg-gradient-to-br from-slate-50 to-slate-100 flex items-center justify-center p-4">
       <div className="w-full max-w-md">
-        {/* Login Card */}
+       
         <div className="bg-white rounded-lg shadow-xl overflow-hidden">
-          {/* Header */}
           <div className="bg-gradient-to-r from-blue-600 to-blue-700 px-8 py-6">
-              {/* <div className="flex items-center justify-center mb-2">
-                <div className="w-12 h-12 bg-white rounded-lg flex items-center justify-center">
-                  <svg className="w-8 h-8 text-blue-600" viewBox="0 0 24 24" fill="currentColor">
-                    <path d="M12 2L2 7v10c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V7l-10-5z"/>
-                  </svg>
-                </div>
-              </div> */}
+             
             <h1 className="text-2xl font-bold text-white text-center">AtlasLogix</h1>
             <p className="text-blue-100 text-center text-sm mt-1">Compliance Platform</p>
           </div>
 
-          {/* Form */}
+     
           <div className="px-8 py-8">
             <h2 className="text-xl font-semibold text-slate-800 mb-2">Welcome back</h2>
             <p className="text-slate-600 text-sm mb-6">Sign in to your account to continue</p>
@@ -67,7 +59,7 @@ const { login } = useAuth();
             )}
 
             <div className="space-y-5">
-              {/* Email Field */}
+             
               <div>
                 <label htmlFor="email" className="block text-sm font-medium text-slate-700 mb-2">
                   Email Address
@@ -84,7 +76,7 @@ const { login } = useAuth();
                 />
               </div>
 
-              {/* Password Field */}
+              
               <div>
                 <label htmlFor="password" className="block text-sm font-medium text-slate-700 mb-2">
                   Password
@@ -101,18 +93,9 @@ const { login } = useAuth();
                 />
               </div>
 
-              {/* Remember Me & Forgot Password */}
-              <div className="flex items-center justify-between text-sm">
-                <label className="flex items-center cursor-pointer">
-                  <input type="checkbox" className="w-4 h-4 text-blue-600 border-slate-300 rounded focus:ring-blue-500" />
-                  <span className="ml-2 text-slate-600">Remember me</span>
-                </label>
-                <button className="text-blue-600 hover:text-blue-700 font-medium">
-                  Forgot password?
-                </button>
-              </div>
+           
 
-              {/* Submit Button */}
+             
               <button
                 onClick={handleSubmit}
                 disabled={isLoading}
@@ -132,28 +115,12 @@ const { login } = useAuth();
               </button>
             </div>
 
-            {/* Test Credentials Info */}
-            <div className="mt-6 p-3 bg-slate-50 rounded-lg border border-slate-200">
-              <p className="text-xs font-semibold text-slate-700 mb-1">Test Credentials</p>
-              <p className="text-xs text-slate-600">Email: auditor@atlaslogix.test</p>
-              <p className="text-xs text-slate-600">Password: password</p>
-            </div>
+         
           </div>
 
-          {/* Footer */}
-          <div className="px-8 py-4 bg-slate-50 border-t border-slate-200">
-            <p className="text-xs text-slate-500 text-center">
-              © 2026 AtlasLogix. Cloud Logistics Compliance Platform
-            </p>
-          </div>
+     
         </div>
 
-        {/* Additional Info */}
-        <div className="mt-4 text-center">
-          <p className="text-sm text-slate-600">
-            Need help? <button className="text-blue-600 hover:text-blue-700 font-medium">Contact Support</button>
-          </p>
-        </div>
       </div>
     </div>
   );
